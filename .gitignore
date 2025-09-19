@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtualenv
+venv/
+env/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Indexes, models and large files (do not push heavy files)
+faiss_index/
+*.pt
+*.bin
+*.ckpt
+
+# Secrets
+.env
